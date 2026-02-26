@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "scheme": "stylz",
+    "userInterfaceStyle": "automatic",
+    "orientation": "default",
+    "web": {
+      "bundler": "metro"
+    },
+    "name": "stylz",
+    "slug": "stylz",
+    "plugins": ["expo-font"],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
